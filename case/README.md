@@ -7,3 +7,11 @@ The .STL files here can be downloaded for 3D printing using any 3D printer with 
 For access to the design files in Onshape, see here:  [OpenDosimeter case (top + bottom)](https://cad.onshape.com/documents/07a403b276888ec58c58bf4a/w/17070c312469849a165ab203/e/cd9056bedca93ea5562429ae?renderMode=0&uiState=6a96926ceb8744dc631091d0) 
 
 <img width="476" alt="Revision 2 case, showing the side cut-out for the debug pins" src="https://github.com/OpenDosimeter/OpenDosimeter/blob/main/docs/Case%20Rev%202%20rendering.png">
+
+## Faceted case by Jungsoo Lee
+
+This alternative case for the Revision 2 board has a larger side button and a separate power slider. It covers the debug pins.
+
+[Print files and assembly guide](faceted-case/)
+
+<img src="faceted-case/case.png" width="476" alt="Rendering of the faceted case with orange and lime green controls">
