@@ -1,4 +1,4 @@
-# Faceted case for OpenDosimeter
+# OpenDosimeter Case Version 2
 
 Designed by [Jungsoo Lee](https://github.com/asqwee0327) for the Revision 2 board.
 
