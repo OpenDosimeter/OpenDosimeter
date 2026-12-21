@@ -12,6 +12,6 @@ For access to the design files in Onshape, see here:  [OpenDosimeter case (top +
 
 This alternative case for the Revision 2 board has a larger side button and a separate power slider. It covers the debug pins.
 
-[Print files and assembly guide](faceted-case/)
+[Print files and assembly guide](OpenDosimeter%20Case%20Version%202/)
 
-<img src="faceted-case/case.png" width="476" alt="Rendering of the faceted case with orange and lime green controls">
+<img src="OpenDosimeter%20Case%20Version%202/case.png" width="476" alt="Rendering of the faceted case with orange and lime green controls">
